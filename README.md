@@ -71,6 +71,14 @@
 <table width="100%" align="center">
   <tr>
     <td align="center" width="33%" valign="top">
+      <a href="https://www.credly.com/badges/d42abd97-6a46-4ad1-a516-605cb36a29d5" target="_blank">
+        <img src="https://training.linuxfoundation.org/wp-content/uploads/2021/09/KCNA-Logo-300x300.png" width="110" alt="KCNA: Kubernetes and Cloud Native Associate" />
+      </a><br><br>
+      <b>KCNA: Kubernetes and Cloud Native Associate</b><br>
+      The Linux Foundation<br>
+      <i>Issued on November 19, 2026</i>
+    </td>
+    <td align="center" width="33%" valign="top">
       <a href="https://certificates.future-network-cert.com/e3989a56-e456-4905-933b-dbe5d7505da1#acc.JYRayEx8" target="_blank">
         <img src="https://templates-eu.images.credential.net/17108026178753384590747810198126.png" width="110" alt="iSAQB Certified Professional for Software Architecture" />
       </a><br><br>
@@ -86,6 +94,8 @@
       The Open Group<br>
       <i>Issued on Oct 7, 2024</i>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%" valign="top">
       <a href="https://www.credly.com/badges/f806c4f5-0fae-4e73-8c4a-4e88347310e7" target="_blank">
         <img src="https://images.credly.com/images/a2790314-008a-4c3d-9553-f5e84eb359ba/image.png" width="110" alt="Professional Scrum Master™ I (PSM I)" />
@@ -94,8 +104,6 @@
       Scrum.org<br>
       <i>Issued on Apr 3, 2024</i>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%" valign="top">
       <a href="https://www.credly.com/badges/489225c5-1417-4970-af3d-b98f8450f489" target="_blank">
         <img src="https://images.credly.com/images/03205ada-b7e1-4e5b-bddf-15c5c29f9ddf/image.png" width="110" alt="Eclipse Foundation Committer" />
@@ -112,8 +120,6 @@
       Microsoft<br>
       <i>Issued on May 15, 2023</i>
     </td>
-    <td align="center" width="33%" valign="top">
-      </td>
   </tr>
 </table>
 
